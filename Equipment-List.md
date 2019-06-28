@@ -1,20 +1,53 @@
-Specific Hardware
-| Tables        | Are           | Cool  |
-| ------------- |---------------| ------|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+## Specific Hardware
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Battery</td>
+<td>Voltaic</td>
+<td>https://www.voltaicsystems.com/v44</td>
+</tr>
+</tbody>
+</table>
 
-Generic Components
-| Tables        | Are           | Cool  |
-| ------------- |---------------| ------|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+## Generic Components
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Battery</td>
+<td>Voltaic</td>
+<td>https://www.voltaicsystems.com/v44</td>
+</tr>
+</tbody>
+</table>
 
-Enclosure
-| Tables        | Are           | Cool  |
-| ------------- |---------------| ------|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+## Enclosure
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Description</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Battery</td>
+<td>Voltaic</td>
+<td>https://www.voltaicsystems.com/v44</td>
+</tr>
+</tbody>
+</table>
